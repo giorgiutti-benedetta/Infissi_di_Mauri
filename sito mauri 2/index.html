@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mauri Infissi | Finestre e serramenti con posa</title>
+    <meta name="description" content="Finestre, porte d'ingresso, persiane e zanzariere. Sopralluogo, preventivo e installazione degli infissi in tutta la zona.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stile.css">
+</head>
+<body>
+
+    <header class="barra" id="barra">
+        <a href="#top" class="marchio" aria-label="Mauri Infissi, torna in alto">
+            <!-- Logo provvisorio: sostituiscilo con <img src="immagini/logo.svg" alt="Mauri Infissi"> -->
+            <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+                <rect x="2" y="2" width="28" height="28" rx="2" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M16 2v28M2 16h28" stroke="currentColor" stroke-width="2.5"/>
+            </svg>
+            <span>Mauri Infissi</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="menu" id="menu">
+            <a href="#servizi">Servizi</a>
+            <a href="#come-lavoriamo">Come lavoriamo</a>
+            <a href="#contatti" class="menu-cta">Contatti</a>
+        </nav>
+    </header>
+
+    <main id="top">
+
+        <section class="hero">
+            <div class="hero-testo">
+                <h1>Cambia i tuoi infissi con chi ti segue dal preventivo alla posa.</h1>
+                <p>Finestre, porte d'ingresso, persiane e zanzariere. Vengo da te a misurare, ti preparo un preventivo chiaro e mi occupo dell'installazione.</p>
+                <div class="azioni">
+                    <a href="tel:+390000000000" class="bottone bottone-pieno">Chiama ora</a>
+                    <a href="https://wa.me/390000000000" class="bottone bottone-vuoto">Scrivi su WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="hero-finestra">
+                <div class="finestra" id="finestra">
+                    <div class="telaio">
+                        <div class="vetro-fisso"></div>
+                        <div class="anta" id="anta">
+                            <div class="vetro-anta"></div>
+                            <span class="maniglia"></span>
+                        </div>
+                    </div>
+                    <div class="davanzale"></div>
+                </div>
+                <button class="apri-finestra" id="apriFinestra" type="button" aria-pressed="false">Apri la finestra</button>
+            </div>
+        </section>
+
+        <section class="sezione" id="servizi">
+            <h2>Cosa trovi da noi</h2>
+            <ul class="elenco-servizi">
+                <li>
+                    <h3>Finestre</h3>
+                    <p>PVC, alluminio e legno-alluminio, con vetri doppi o tripli per isolare meglio da freddo e rumore.</p>
+                </li>
+                <li>
+                    <h3>Porte d'ingresso</h3>
+                    <p>Portoncini blindati e non, scelti per sicurezza e aspetto della facciata.</p>
+                </li>
+                <li>
+                    <h3>Persiane e tapparelle</h3>
+                    <p>Oscuranti in vari materiali e colori, anche motorizzati.</p>
+                </li>
+                <li>
+                    <h3>Zanzariere</h3>
+                    <p>Su misura, a scorrimento o a rullo, adatte a ogni tipo di serramento.</p>
+                </li>
+                <li>
+                    <h3>Consulenza sulle detrazioni</h3>
+                    <p>Ti spiego quali agevolazioni fiscali possono valere per il tuo caso, prima di decidere.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section class="sezione sezione-scura" id="come-lavoriamo">
+            <h2>Come lavoriamo</h2>
+            <ol class="passi">
+                <li>
+                    <h3>Sopralluogo</h3>
+                    <p>Vengo a casa tua, rilevo le misure e ascolto cosa ti serve.</p>
+                </li>
+                <li>
+                    <h3>Preventivo</h3>
+                    <p>Ricevi un'offerta scritta, con materiali e costi spiegati voce per voce.</p>
+                </li>
+                <li>
+                    <h3>Ordine</h3>
+                    <p>Confermi la scelta e gli infissi vengono prodotti sulle tue misure.</p>
+                </li>
+                <li>
+                    <h3>Posa</h3>
+                    <p>Installazione, sigillatura e controllo finale del lavoro.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section class="sezione" id="contatti">
+            <h2>Contatti</h2>
+
+            <div class="contatti-griglia">
+                <dl class="dati">
+                    <dt>Telefono</dt>
+                    <dd><a href="tel:+390000000000">+39 000 000 0000</a></dd>
+
+                    <dt>WhatsApp</dt>
+                    <dd><a href="https://wa.me/390000000000">Scrivimi un messaggio</a></dd>
+
+                    <dt>Instagram</dt>
+                    <dd><a href="https://www.instagram.com/nomeprofilo/" target="_blank" rel="noopener">@nomeprofilo</a></dd>
+
+                    <dt>Email</dt>
+                    <dd><a href="mailto:info@esempio.it">info@esempio.it</a></dd>
+
+                    <dt>Zona di lavoro</dt>
+                    <dd>Trieste e provincia</dd>
+                </dl>
+
+                <form class="modulo" id="modulo">
+                    <h3>Richiedi un sopralluogo</h3>
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" required autocomplete="name">
+
+                    <label for="comune">Comune</label>
+                    <input type="text" id="comune" name="comune" required autocomplete="address-level2">
+
+                    <label for="messaggio">Cosa vuoi cambiare?</label>
+                    <textarea id="messaggio" name="messaggio" rows="4" placeholder="Per esempio: 6 finestre e un portoncino"></textarea>
+
+                    <button type="submit" class="bottone bottone-pieno">Invia su WhatsApp</button>
+                    <p class="nota">Si apre WhatsApp con il messaggio già scritto: devi solo premere invio.</p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="piede">
+        <p>&copy; <span id="anno">2026</span> Mauri Infissi. Tutti i diritti riservati.</p>
+        <p>P.IVA 00000000000</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
